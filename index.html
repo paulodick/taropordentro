@@ -418,6 +418,16 @@ h1,h2,h3{color:#F3E6C4}
 .plan__warn{font-size:.75rem;color:#F0B27A;background:rgba(238,108,30,.10);border-radius:10px;padding:9px 12px;margin:0}
 .chk--off{background:rgba(255,255,255,.14)!important;color:rgba(255,255,255,.45)!important}
 li.off{color:#8E86B0;text-decoration:line-through}
+/* ===== bônus extra: Sua Carta de 2027 ===== */
+.c27{display:grid;gap:26px;align-items:center}
+.c27__fan{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.c27__fan button{border:1px solid rgba(201,162,74,.55);border-radius:10px;padding:0;cursor:zoom-in;aspect-ratio:210/297;background-size:cover;background-position:center;box-shadow:var(--shadow)}
+.c27__tx{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.c27__tx p{color:var(--muted)}
+.c27__tx ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.c27__tx .btn{margin-top:10px}
+.c27__tx li{display:flex;gap:10px;align-items:flex-start}
+@media (min-width:900px){.c27{grid-template-columns:1.1fr 1fr;gap:44px}}
 </style>
 </head>
 <body>
@@ -438,6 +448,21 @@ li.off{color:#8E86B0;text-decoration:line-through}
     <span class="chk-item"><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span>Feito para quem está começando</span>
   </div>
 </div></section>
+
+<!-- 3. BÔNUS EXTRA: SUA CARTA DE 2027 -->
+<section class="section" id="carta-2027" style="padding-top:clamp(20px,3vw,36px)"><div class="container"><div class="c27">
+  <div class="c27__fan">
+    <button type="button" style="background-image:url(assets/thumb/carta2027-capa.jpg)" data-full="assets/carta2027-capa.jpg" data-name="Sua Carta de 2027 — Capa" aria-label="Ampliar a capa do bônus Sua Carta de 2027"></button>
+    <button type="button" style="background-image:url(assets/thumb/carta2027-tabela.jpg)" data-full="assets/carta2027-tabela.jpg" data-name="Sua Carta de 2027 — Tabela pronta" aria-label="Ampliar a tabela de datas do bônus Sua Carta de 2027"></button>
+    <button type="button" style="background-image:url(assets/thumb/carta2027-cartas.jpg)" data-full="assets/carta2027-cartas.jpg" data-name="Sua Carta de 2027 — As cartas" aria-label="Ampliar uma página de cartas do bônus Sua Carta de 2027"></button>
+  </div>
+  <div class="c27__tx"><span class="eyebrow">Bônus extra do acesso completo</span><h2>Qual é a sua carta de 2027?</h2>
+    <p>Um guia de 8 páginas para descobrir a sua carta do ano pela data de nascimento e usar a mensagem dela ao longo de 2027.</p>
+    <ul><li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Tabela pronta: cruze o dia com o mês e veja o seu número, sem fazer conta</span></li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>O que aproveitar, o que cuidar e a pergunta do ano de cada carta</span></li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>A página da ficha completa no e-book, para ir mais fundo</span></li></ul>
+    <a class="btn btn-primary" href="#oferta">Quero descobrir a minha carta</a></div>
+</div></div></section>
 
 <!-- 4. CONTEÚDO PRINCIPAL -->
 <section class="section" id="conteudo"><div class="container stack g36"><div class="head"><span class="eyebrow">Conteúdo completo</span><h2>Uma coleção para acompanhar seus estudos, carta por carta</h2><p>As 78 fichas estão organizadas para você conhecer a estrutura do baralho, observar os símbolos e voltar a cada carta sempre que quiser revisar.</p></div>
@@ -498,17 +523,18 @@ li.off{color:#8E86B0;text-decoration:line-through}
 </div></div></div></section>
 
 <!-- 14. OFERTA -->
-<section class="section" id="oferta"><div class="container stack g36"><div class="head"><span class="eyebrow">Seu acesso</span><h2>Escolha como quer estudar as 78 cartas</h2><p>O acesso completo traz as 78 fichas e os seis bônus para começar a praticar. Os dois têm garantia de 7 dias.</p></div>
+<section class="section" id="oferta"><div class="container stack g36"><div class="head"><span class="eyebrow">Seu acesso</span><h2>Escolha como quer estudar as 78 cartas</h2><p>O acesso completo traz as 78 fichas, os seis bônus para começar a praticar e o extra Sua Carta de 2027. Os dois têm garantia de 7 dias.</p></div>
 <div class="plans plans--2"><article class="plan plan--hot" id="plano"><span class="plan__ribbon">★ Recomendado para começar</span>
   <div style="max-width:280px;margin:6px auto 0;width:100%"><img class="prodimg" src="assets/thumb/hero.jpg" alt="Tarô por Dentro: atlas e fichas visuais das cartas" width="1100" height="733" loading="lazy"></div>
   <span class="plan__label">Acesso completo</span>
   <h3>Tarô por Dentro — acesso completo</h3>
-  <p class="plan__sub">78 fichas visuais + 6 bônus para começar</p>
+  <p class="plan__sub">78 fichas visuais + 6 bônus + Sua Carta de 2027</p>
   <div class="price"><b>R$ 29,90</b><span>pagamento único</span></div>
   <ul>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>22 fichas</strong> dos Arcanos Maiores</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>56 fichas</strong> dos Arcanos Menores</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>6 fichas bônus</strong>: mapa para começar, perguntas, tiragens de uma e três cartas, combinações e prática guiada</span></li>
+    <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>Bônus extra: Sua Carta de 2027</strong>, com a tabela pronta por data de nascimento</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Material completo em português</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Arquivo digital de 85 páginas, incluindo capa</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Acesso vitalício, liberado após a confirmação do pagamento</span></li>
@@ -522,7 +548,7 @@ li.off{color:#8E86B0;text-decoration:line-through}
   <h3>Tarô por Dentro — essencial</h3>
   <p class="plan__sub">As 78 fichas visuais das cartas</p>
   <div class="price"><b>R$ 19,90</b><span>pagamento único</span></div>
-  <p class="plan__warn">Versão essencial: sem os seis bônus de iniciação. Por R$ 10 a mais, o acesso completo inclui os seis.</p>
+  <p class="plan__warn">Versão essencial: sem os seis bônus de iniciação. Por R$ 10 a mais, o acesso completo inclui os seis e o extra Sua Carta de 2027.</p>
   <ul>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>22 fichas</strong> dos Arcanos Maiores</span></li>
     <li><span class="chk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span><strong>56 fichas</strong> dos Arcanos Menores</span></li>
@@ -535,6 +561,7 @@ li.off{color:#8E86B0;text-decoration:line-through}
     <li class="off"><span class="chk chk--off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Bônus 4: Tiragem de três cartas</span></li>
     <li class="off"><span class="chk chk--off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Bônus 5: Combinações de cartas</span></li>
     <li class="off"><span class="chk chk--off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Bônus 6: Prática guiada</span></li>
+    <li class="off"><span class="chk chk--off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span>Bônus extra: Sua Carta de 2027</span></li>
   </ul>
   <a class="btn btn-outline btn-block" href="https://pay.wiapy.com/Wl3odGVWfD" data-checkout data-plan="essencial" rel="noopener">Quero o acesso essencial</a>
   <p class="guar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.4"/></svg>Garantia de 7 dias</p>
@@ -550,7 +577,7 @@ li.off{color:#8E86B0;text-decoration:line-through}
   <details><summary>Preciso saber jogar tarô?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>Não. O material foi organizado para quem está começando, com fichas das cartas e recursos para praticar as primeiras tiragens.</p></details>
   <details><summary>Quantas cartas estão incluídas?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>São 78 fichas: 22 dos Arcanos Maiores e 56 dos Arcanos Menores, divididos entre Paus, Copas, Espadas e Ouros.</p></details>
   <details><summary>O que são os seis bônus?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>São fichas complementares sobre a estrutura do baralho, perguntas, tiragens, combinações e prática.</p></details>
-  <details><summary>Os bônus são arquivos separados?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>O material de entrega reúne as 78 cartas e os seis bônus em um arquivo digital completo de 85 páginas, incluindo a capa.</p></details>
+  <details><summary>Os bônus são arquivos separados?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>O material de entrega reúne as 78 cartas e os seis bônus em um arquivo digital completo de 85 páginas, incluindo a capa. O bônus extra Sua Carta de 2027 vem em um PDF à parte, de 8 páginas.</p></details>
   <details><summary>Preciso ter um baralho físico?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>Você pode começar a estudar as imagens e os conceitos pelo material. Um baralho pode ajudar quando quiser praticar tiragens com cartas físicas.</p></details>
   <details><summary>Como recebo o acesso?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>As instruções são enviadas após a confirmação do pagamento, pelos dados informados no checkout. O acesso é vitalício: você paga uma vez e pode consultar o material quando quiser, sem prazo para expirar.</p></details>
   <details><summary>Posso estudar pelo celular?<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary><p>Sim. O arquivo digital pode ser aberto no celular, tablet ou computador.</p></details>
@@ -703,7 +730,7 @@ var CHECKOUT_ESSENCIAL = "https://pay.wiapy.com/Wl3odGVWfD";   /* essencial — 
   document.addEventListener("click", function (ev) {
     var el = ev.target.closest ? ev.target.closest("[data-full]") : null;
     if (!el) return;
-    var scope = el.closest(".marquee,.bonus,.grid,.split") || document;
+    var scope = el.closest(".marquee,.bonus,.grid,.split,.c27__fan") || document;
     group = Array.prototype.filter.call(scope.querySelectorAll("[data-full]"), function (n) { return !n.dataset.clone && n.getAttribute("aria-hidden") !== "true"; });
     var pos = -1;
     group.forEach(function (n, k) { if (n.dataset.full === el.dataset.full && pos < 0) pos = k; });
