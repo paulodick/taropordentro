@@ -442,7 +442,9 @@ body{padding-bottom:0!important}
 .deck__b{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
 .deck__b p{color:var(--muted);font-size:.9rem}
 .deck__b b{font-family:var(--serif);font-size:1.5rem;color:#F3E6C4}
-.deck__b .btn{margin-top:auto;padding:15px 14px;font-size:.82rem}
+.deck__b i{font-style:normal;font-weight:600;font-size:.95rem;color:var(--muted)}
+.deck__b b,.deck__b i{margin-top:auto}
+.deck__b .btn{padding:15px 14px;font-size:.82rem}
 .wa{width:20px;height:20px;flex:none;fill:currentColor}
 .steps--3{max-width:900px;margin:0 auto;width:100%}
 @media (min-width:640px){.steps--3{grid-template-columns:repeat(3,1fr)}}
@@ -455,14 +457,14 @@ body{padding-bottom:0!important}
   <nav class="tabs" aria-label="Páginas"><a href="index.html" data-interno>Material digital</a><a href="taros.html" data-interno aria-current="page">Baralhos à venda</a></nav>
   <h1>Quer ter o seu <span class="hl">baralho de tarô</span>?</h1>
   <p style="max-width:52ch;color:var(--muted);font-size:1.05rem">Os baralhos físicos são vendidos à parte do material digital. O atendimento é direto pelo WhatsApp.</p>
-  <div class="topbuy"><a class="btn btn-primary" data-wa="Oi! Vi a página do Tarô por Dentro e quero saber quais baralhos de tarô estão à venda."><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.970-.14.16-.29.18-.53.06-.25-.12-1.040-.38-1.980-1.220-.73-.65-1.230-1.460-1.370-1.700-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.050s.88 2.380 1 2.540c.13.17 1.740 2.650 4.210 3.720.59.25 1.050.4 1.410.52.59.19 1.130.16 1.550.1.47-.07 1.460-.6 1.660-1.170.21-.58.21-1.070.15-1.180-.06-.1-.23-.16-.47-.28z"/></svg>Chamar no WhatsApp</a><p>Pergunte o valor e a entrega</p></div>
+  <div class="topbuy"><a class="btn btn-primary" data-wa="Oi! Vi a página do Tarô por Dentro e quero saber quais baralhos de tarô estão à venda."><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.970-.14.16-.29.18-.53.06-.25-.12-1.040-.38-1.980-1.220-.73-.65-1.230-1.460-1.370-1.700-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.55-1.330-.76-1.820-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.23.25-.86.84-.86 2.050s.88 2.380 1 2.540c.13.17 1.740 2.650 4.210 3.720.59.25 1.050.4 1.410.52.59.19 1.130.16 1.550.1.47-.07 1.460-.6 1.660-1.170.21-.58.21-1.070.15-1.180-.06-.1-.23-.16-.47-.28z"/></svg>Chamar no WhatsApp</a><p>Combine o pagamento e a entrega</p></div>
 </div></section>
 <section class="section bg-cream" id="baralhos" hidden><div class="container stack g28"><div class="head"><span class="eyebrow">À venda</span><h2>Escolha o seu baralho</h2></div></div><div class="rolo" style="margin-top:26px"><div class="decks" id="decks"></div><div class="rolo__nav"><button type="button" data-passo="-1" aria-label="Baralhos anteriores">‹</button><button type="button" data-passo="1" aria-label="Próximos baralhos">›</button></div></div></section>
 <dialog class="zoom" id="zoom" aria-label="Foto ampliada"><img alt=""><span></span></dialog>
 <section class="section"><div class="container stack g28"><div class="head"><span class="eyebrow">Como funciona</span><h2>Compra simples, em conversa</h2></div>
   <div class="steps steps--3">
     <div class="step"><span class="step__n">1</span><h3>Chame no WhatsApp</h3><p>O botão já abre a conversa com a mensagem pronta.</p></div>
-    <div class="step"><span class="step__n">2</span><h3>Escolha o baralho</h3><p>Diga qual você gostou e pergunte o valor.</p></div>
+    <div class="step"><span class="step__n">2</span><h3>Escolha o baralho</h3><p>Diga qual você gostou e tire suas dúvidas.</p></div>
     <div class="step"><span class="step__n">3</span><h3>Combine a entrega</h3><p>O pagamento e a entrega são combinados na conversa.</p></div>
   </div></div></section>
 <section class="section bg-cream"><div class="container stack g16" style="align-items:center;text-align:center"><h2>Ainda não conhece as cartas?</h2><p style="max-width:54ch;color:var(--muted)">O Tarô por Dentro é o material digital, com 78 fichas visuais que explicam cada carta. Ele é vendido separado do baralho.</p><a class="btn btn-outline" href="index.html" data-interno>Conhecer o material digital</a></div></section>
@@ -475,23 +477,23 @@ body{padding-bottom:0!important}
 /* Número do WhatsApp: só dígitos, com 55 + DDD. Ex.: "5511999999999" */
 var WHATSAPP = "5551991126991";
 
-/* Baralhos à venda. "foto" é o nome do arquivo em assets/baralhos (grande) e assets/baralhos/p (miniatura). */
+/* Baralhos à venda. Sem "preco", aparece "Consulte o valor". "foto" é o nome do arquivo em assets/baralhos (grande) e assets/baralhos/p (miniatura). */
 var BARALHOS = [
   { nome: "Tarô das Bruxas", texto: "Ellen Dugan", foto: "taro-das-bruxas" },
   { nome: "Mystic Faerie Tarot", texto: "Linda Ravenscroft", foto: "mystic-faerie" },
-  { nome: "Deviant Moon Tarot", texto: "Borderless Edition · Patrick Valenza", foto: "deviant-moon" },
-  { nome: "Crystal Visions Tarot", texto: "Jennifer Galasso", foto: "crystal-visions" },
-  { nome: "The Hobbit Tarot", texto: "Peter Pracownik e Terry Donaldson", foto: "hobbit" },
+  { nome: "Deviant Moon Tarot", texto: "Borderless Edition · Patrick Valenza", foto: "deviant-moon", preco: "R$ 180,00" },
+  { nome: "Crystal Visions Tarot", texto: "Jennifer Galasso", foto: "crystal-visions", preco: "R$ 235,00" },
+  { nome: "The Hobbit Tarot", texto: "Peter Pracownik e Terry Donaldson", foto: "hobbit", preco: "R$ 1.889,00" },
   { nome: "El Tarot de los Cuentos de Hadas", texto: "Lisa Hunt", foto: "cuentos-de-hadas" },
-  { nome: "Eight Coins’ Tattoo Tarot", texto: "Lana Zellner", foto: "tattoo" },
-  { nome: "Renaissance Tarot", texto: "Brian Williams", foto: "renaissance" },
-  { nome: "The Hermetic Tarot", texto: "Godfrey Dowson", foto: "hermetic" },
-  { nome: "The Vampires Tarot of the Eternal Night", texto: "78 arcanos", foto: "vampires" },
+  { nome: "Eight Coins’ Tattoo Tarot", texto: "Lana Zellner", foto: "tattoo", preco: "R$ 340,00" },
+  { nome: "Renaissance Tarot", texto: "Brian Williams", foto: "renaissance", preco: "R$ 230,00" },
+  { nome: "The Hermetic Tarot", texto: "Godfrey Dowson", foto: "hermetic", preco: "R$ 250,00" },
+  { nome: "The Vampires Tarot of the Eternal Night", texto: "78 arcanos", foto: "vampires", preco: "R$ 450,00" },
   { nome: "China Tarot", texto: "Der Jen", foto: "china" },
   { nome: "Medieval Tarot", texto: "Guido Zibordi Marchesi", foto: "medieval" },
-  { nome: "The Tarot of Fire", texto: "78 arcanos", foto: "fire" },
+  { nome: "The Tarot of Fire", texto: "78 arcanos", foto: "fire", preco: "R$ 284,00" },
   { nome: "Lo Scarabeo Tarot", texto: "Lo Scarabeo", foto: "lo-scarabeo" },
-  { nome: "Spirit of the Wheel", texto: "Baralho de meditação · Linda Ewashina", foto: "spirit-wheel" }
+  { nome: "Spirit of the Wheel", texto: "Baralho de meditação · Linda Ewashina", foto: "spirit-wheel", preco: "R$ 283,00" }
 ];
 
 (function () {
@@ -501,7 +503,7 @@ var BARALHOS = [
     var f = document.createElement("button"); f.type = "button"; f.className = "deck__f"; f.dataset.foto = b.foto; f.dataset.nome = b.nome; f.setAttribute("aria-label", "Ampliar foto: " + b.nome);
     var i = document.createElement("img"); i.src = "assets/baralhos/p/" + b.foto + ".jpg"; i.alt = "Caixa do baralho " + b.nome; f.appendChild(i); c.appendChild(f);
     var d = document.createElement("div"); d.className = "deck__b";
-    [["h3", b.nome], ["p", b.texto]].forEach(function (x) { if (x[1]) { var e = document.createElement(x[0]); e.textContent = x[1]; d.appendChild(e); } });
+    [["h3", b.nome], ["p", b.texto], [b.preco ? "b" : "i", b.preco || "Consulte o valor"]].forEach(function (x) { if (x[1]) { var e = document.createElement(x[0]); e.textContent = x[1]; d.appendChild(e); } });
     var a = document.createElement("a"); a.className = "btn btn-primary"; a.textContent = "Quero este";
     a.dataset.wa = "Oi! Vi o baralho " + b.nome + " na página do Tarô por Dentro e quero comprar."; d.appendChild(a);
     c.appendChild(d); box.appendChild(c); sec.hidden = false;
