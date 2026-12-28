@@ -571,7 +571,7 @@ li.off{color:#8E86B0;text-decoration:line-through}
   </ul>
   <a class="btn btn-outline btn-block" href="https://pay.wiapy.com/xJea1wywfey" data-checkout data-plan="essencial" rel="noopener">Quero o acesso essencial</a>
   <p class="guar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.4-3 8.2-7 9.5-4-1.3-7-5.1-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.4"/></svg>Garantia de 7 dias</p>
-</article></div></div></section>
+</article></div><p class="center"><a class="textlink" href="taros.html" data-interno>Procurando um baralho de tarô? Veja os que estão à venda →</a></p></div></section>
 
 <!-- 15. GARANTIA -->
 <section class="section bg-cream" style="padding-block:clamp(32px,4vw,46px)"><div class="container stack g20"><div class="notice"><div class="notice__selo" role="img" aria-label="Selo de garantia de 7 dias"></div><div class="stack g10"><span class="tag-warn">Garantia de 7 dias</span><h3>Sua compra está protegida</h3><p>Você tem sete dias, a partir da confirmação da compra, para conhecer o material. Se ele não corresponder ao que foi apresentado nesta página, poderá solicitar o reembolso dentro do prazo e pelas regras informadas no checkout.</p></div></div>
@@ -640,7 +640,7 @@ var CHECKOUT_ESSENCIAL = "https://pay.wiapy.com/xJea1wywfey";   /* essencial —
     } catch (e) { return url; }
   }
   function repassar(el) { var h = el.getAttribute("href"); if (h && h.charAt(0) !== "#") el.setAttribute("href", withUtms(h)); }
-  document.querySelectorAll("[data-checkout]").forEach(repassar);
+  document.querySelectorAll("[data-checkout],[data-interno]").forEach(repassar);
   document.addEventListener("click", function (ev) {
     var a = ev.target && ev.target.closest ? ev.target.closest("[data-checkout]") : null;
     if (!a) return;
