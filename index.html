@@ -20,6 +20,15 @@
      configuração do domínio.
      ===================================================================== -->
 
+<!-- Topo "Sua Carta de 2027": só para quem chega pelos anúncios dessa campanha.
+     Para ver à mão, abra a página com ?topo=2027 no fim do endereço. -->
+<script>
+try {
+  var q27 = new URLSearchParams(location.search);
+  if (q27.get("topo") === "2027" || /Carta de 2027|52532381838591/i.test(q27.get("utm_campaign") || "")) document.documentElement.classList.add("vem27");
+} catch (e) {}
+</script>
+
 <!-- ===================== Meta Pixel (topo do site) =====================
      Coloque o número do pixel do Tarô por Dentro em PIXEL_ID.
      Enquanto estiver vazio, nada é enviado ao Meta.
@@ -437,6 +446,13 @@ li.off{color:#8E86B0;text-decoration:line-through}
 .c27__tx .btn{margin-top:10px}
 .c27__tx li{display:flex;gap:10px;align-items:flex-start}
 @media (min-width:900px){.c27{grid-template-columns:1.1fr 1fr;gap:44px}}
+/* topo da campanha Sua Carta de 2027 */
+html:not(.vem27) .so27{display:none!important}
+.vem27 .so-padrao{display:none!important}
+.t27{width:100%;max-width:560px;margin:4px auto;border-radius:16px;border:1px solid rgba(201,162,74,.45);background:rgba(255,255,255,.04);padding:16px}
+.t27 div{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.t27 img{width:100%;height:auto;border-radius:8px;display:block}
+.t27 figcaption{margin-top:12px;color:var(--muted);font-size:.9rem}
 /* abas do topo */
 .tabs{display:flex;justify-content:center;gap:8px;margin:-8px 0}
 .tabs a{padding:9px 15px;border-radius:999px;border:1px solid var(--line);font-size:.84rem;font-weight:600;text-decoration:none;color:var(--muted);white-space:nowrap}
@@ -450,16 +466,20 @@ li.off{color:#8E86B0;text-decoration:line-through}
 <section class="section hero" style="padding-top:clamp(30px,4vw,44px)"><div class="container stack g24" style="align-items:center;text-align:center">
   <div class="brandline"><b>TARÔ POR DENTRO</b><span>Atlas Visual das 78 Cartas</span></div>
   <nav class="tabs" aria-label="Páginas"><a href="index.html" data-interno aria-current="page">Material digital</a><a href="taros.html" data-interno>Baralhos à venda</a></nav>
-  <span class="eyebrow">E-book digital · leia no celular</span>
-  <h1>Entenda o que cada carta do tarô quer dizer, <span class="hl">sem decorar significados</span></h1>
-  <p style="max-width:58ch;color:var(--muted);font-size:1.05rem">78 fichas visuais, uma para cada carta, com os símbolos explicados e 6 bônus para fazer suas primeiras tiragens.</p>
+  <span class="eyebrow so-padrao">E-book digital · leia no celular</span>
+  <span class="eyebrow so27">Guia Sua Carta de 2027</span>
+  <h1 class="so27">Qual é a sua <span class="hl">carta de 2027?</span></h1>
+  <h1 class="so-padrao">Entenda o que cada carta do tarô quer dizer, <span class="hl">sem decorar significados</span></h1>
+  <p class="so27" style="max-width:58ch;color:var(--muted);font-size:1.05rem">Descubra pela sua data de nascimento, com a tabela pronta. O guia vem junto com as 78 cartas do tarô explicadas e 6 bônus para suas primeiras tiragens.</p>
+  <p class="so-padrao" style="max-width:58ch;color:var(--muted);font-size:1.05rem">78 fichas visuais, uma para cada carta, com os símbolos explicados e 6 bônus para fazer suas primeiras tiragens.</p>
   <div class="buybox" id="topbuy">
     <div class="buybox__price"><b>R$ 29,90</b><span>acesso completo · pagamento único</span></div>
-    <a class="btn btn-primary btn-block" href="#oferta">Quero o Tarô por Dentro</a>
+    <a class="btn btn-primary btn-block" href="#oferta"><span class="so-padrao">Quero o Tarô por Dentro</span><span class="so27">Descobrir a minha carta</span></a>
     <p class="guar">Pix ou cartão · garantia de 7 dias</p>
-    <p class="buybox__alt">Só as 78 fichas, sem os bônus: <a href="#plano-essencial">R$ 19,90</a></p>
+    <p class="buybox__alt">Só as 78 fichas, <span class="so-padrao">sem os bônus</span><span class="so27">sem o guia de 2027 e sem os bônus</span>: <a href="#plano-essencial">R$ 19,90</a></p>
   </div>
   <p class="digital"><b>É um material digital.</b> Você lê no celular, tablet ou computador. Não acompanha baralho físico.</p>
+  <figure class="t27 so27"><div><img src="assets/thumb/carta2027-capa.jpg" alt="Capa do guia Sua Carta de 2027"><img src="assets/thumb/carta2027-cartas.jpg" alt="Página do guia com as cartas do ano"></div><figcaption>O que aproveitar, o que cuidar e a pergunta do ano da sua carta.</figcaption></figure>
   <img class="hero__img" src="assets/thumb/hero.jpg" alt="Coleção completa do Tarô por Dentro: atlas ao centro cercado por fichas das cartas e da tiragem de três cartas" width="1100" height="733" fetchpriority="high">
   <a class="textlink" href="#amostras">Ver as fichas por dentro ↓</a>
   <div class="chk-row" style="width:100%;max-width:960px">
