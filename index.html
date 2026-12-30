@@ -401,6 +401,10 @@ h1,h2,h3{color:#F3E6C4}
 .buybox__price span{font-size:.82rem;color:var(--muted)}
 .guar{display:flex;align-items:center;justify-content:center;gap:7px;font-size:.8rem;color:var(--muted);margin:0;text-align:center}
 .guar svg{width:16px;height:16px;flex:none;fill:none;stroke:var(--gold-light);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.buybox__alt{margin:0;font-size:.86rem;color:var(--muted)}
+.buybox__alt a{white-space:nowrap;color:var(--gold-light);font-weight:700}
+.digital{margin:0;max-width:420px;font-size:.92rem;line-height:1.5;color:var(--muted)}
+.digital b{color:#F3E6C4}
 .textlink{color:var(--gold-light);font-weight:600;font-size:.92rem;text-decoration:none;border-bottom:1px solid rgba(233,204,126,.4);padding-bottom:2px}
 .stickybuy{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;gap:12px;justify-content:space-between;
   padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,6,25,.96);border-top:1px solid rgba(201,162,74,.45);
@@ -446,10 +450,16 @@ li.off{color:#8E86B0;text-decoration:line-through}
 <section class="section hero" style="padding-top:clamp(30px,4vw,44px)"><div class="container stack g24" style="align-items:center;text-align:center">
   <div class="brandline"><b>TARÔ POR DENTRO</b><span>Atlas Visual das 78 Cartas</span></div>
   <nav class="tabs" aria-label="Páginas"><a href="index.html" data-interno aria-current="page">Material digital</a><a href="taros.html" data-interno>Baralhos à venda</a></nav>
-  <span class="eyebrow">Atlas Visual do Tarô · 78 fichas ilustradas</span>
+  <span class="eyebrow">E-book digital · leia no celular</span>
   <h1>Entenda o que cada carta do tarô quer dizer, <span class="hl">sem decorar significados</span></h1>
   <p style="max-width:58ch;color:var(--muted);font-size:1.05rem">78 fichas visuais, uma para cada carta, com os símbolos explicados e 6 bônus para fazer suas primeiras tiragens.</p>
-  <div class="topbuy" id="topbuy"><a class="btn btn-primary" href="#oferta">Quero o Tarô por Dentro</a><p><b>R$ 29,90</b> · pagamento único · garantia de 7 dias</p></div>
+  <div class="buybox" id="topbuy">
+    <div class="buybox__price"><b>R$ 29,90</b><span>acesso completo · pagamento único</span></div>
+    <a class="btn btn-primary btn-block" href="#oferta">Quero o Tarô por Dentro</a>
+    <p class="guar">Pix ou cartão · garantia de 7 dias</p>
+    <p class="buybox__alt">Só as 78 fichas, sem os bônus: <a href="#plano-essencial">R$ 19,90</a></p>
+  </div>
+  <p class="digital"><b>É um material digital.</b> Você lê no celular, tablet ou computador. Não acompanha baralho físico.</p>
   <img class="hero__img" src="assets/thumb/hero.jpg" alt="Coleção completa do Tarô por Dentro: atlas ao centro cercado por fichas das cartas e da tiragem de três cartas" width="1100" height="733" fetchpriority="high">
   <a class="textlink" href="#amostras">Ver as fichas por dentro ↓</a>
   <div class="chk-row" style="width:100%;max-width:960px">
