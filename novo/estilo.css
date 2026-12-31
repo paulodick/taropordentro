@@ -128,3 +128,14 @@ html:not(.vem27) .so27,.vem27 .so-padrao,[data-checkout][hidden]{display:none}
 #som{flex:none}
 @media(max-width:480px){header{gap:10px}header .marca{font-size:1.02rem}header .bt{padding:.5em .85em}header .cel{font-size:.96rem}#som{width:36px;height:36px}}
 .veu{display:block;position:relative}.veu em{position:absolute;left:50%;top:62%;transform:translate(-50%,-50%);background:var(--tinta);color:var(--creme);font:600 .92rem/1.25 "Albert Sans",sans-serif;padding:.55em .9em;border-radius:7px;text-align:center;width:max-content;max-width:88%}
+
+/* depoimentos */
+#depoimentos{padding:0 var(--g) clamp(84px,11vw,150px)}
+#depoimentos h2{max-width:16ch;margin-bottom:clamp(28px,4vw,52px)}
+#depoimentos ul{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3.4vw,56px)}
+#depoimentos li{border-top:2px solid var(--ouro);padding-top:1.1rem;display:grid;gap:1rem;align-content:start}
+#depoimentos blockquote{margin:0;text-wrap:pretty}#depoimentos b{display:block}
+@media(max-width:760px),(max-aspect-ratio:1/1){#depoimentos ul{grid-template-columns:minmax(0,1fr)}}
+/* celulares estreitos: o botão Comprar cabe inteiro */
+@media(max-width:400px){header{gap:7px;padding-inline:14px}header .marca{font-size:.93rem}}
+@media(max-width:340px){header .cel{display:none}}
